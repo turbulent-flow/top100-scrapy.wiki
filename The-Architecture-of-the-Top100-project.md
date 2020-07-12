@@ -1,6 +1,3 @@
-Top100 is a project that presents the top 100 categories in this world. At present, you can browser the top 100 products of the best sellers on Amazon with http://staging.amazon.top100.technology.
-
-## Architecture
 The current version is V1.0:
 
 ![The Architecture of Top100 - V1.0](https://user-images.githubusercontent.com/20299847/87216391-e346a500-c371-11ea-81d4-fa641eb3b893.jpg)
